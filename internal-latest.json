@@ -1,11 +1,11 @@
 ﻿{
     "versions":  {
-                     "MxZ_TestProgram":  "1.5.49",
+                     "MxZ_TestProgram":  "1.5.50",
                      "MxZ_MultiChannel":  "1.0.30",
                      "MxZ_EISFitter":  "1.1.25",
                      "EIS_IC_TestProgram":  "1.0.45"
                  },
-    "url":  "https://github.com/JeongdoubleD/MUZ_TestProgram-Distribution/releases/download/internal-v1.5.49/MxZ_TestProgram_Total_Setup_Internal_v1.5.49.exe",
-    "notes":  "반복 측정 무한 반복, 대기 시간 시/분/초 입력 추가 및 패널 레이아웃 개선",
+    "url":  "https://github.com/JeongdoubleD/MUZ_TestProgram-Distribution/releases/download/internal-v1.5.50/MxZ_TestProgram_Total_Setup_Internal_v1.5.50.exe",
+    "notes":  "측정 시작 안정화 판단 설정(EIS 재측정 탭) 및 NOT_STABLE 에러/입력 안정화 대기 상태 표시 추가",
     "publishedAt":  "2026-12-14"
 }
