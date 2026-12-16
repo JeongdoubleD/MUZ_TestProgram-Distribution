@@ -1,11 +1,11 @@
 ﻿{
     "versions":  {
-                     "MxZ_TestProgram":  "1.5.51",
-                     "MxZ_MultiChannel":  "1.0.30",
+                     "MxZ_TestProgram":  "1.5.54",
+                     "MxZ_MultiChannel":  "1.0.31",
                      "MxZ_EISFitter":  "1.1.25",
                      "EIS_IC_TestProgram":  "1.0.45"
                  },
-    "url":  "https://github.com/JeongdoubleD/MUZ_TestProgram-Distribution/releases/download/internal-v1.5.51/MxZ_TestProgram_Total_Setup_Internal_v1.5.51.exe",
-    "notes":  "안정화 판단 체크 의미 변경 반영 - 체크박스/에러 문구 갱신, 로그 코드 4/5 표시 추가",
-    "publishedAt":  "2026-12-14"
+    "url":  "https://github.com/JeongdoubleD/MUZ_TestProgram-Distribution/releases/download/internal-v1.5.54/MxZ_TestProgram_Total_Setup_Internal_v1.5.54.exe",
+    "notes":  "v1.5.54 - 오류 코드 6(HOST_DISCONNECT)/7(INVALID_CONDITION) 추가, 온도 센서 오류(bit4) 경고 표시, 저항 보정/LIA 창 주파수 입력 검증 강화(0.01~20000Hz)",
+    "publishedAt":  "2026-12-16"
 }
